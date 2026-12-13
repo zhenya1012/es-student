@@ -1,0 +1,40 @@
+задание: 2.2.4
+проект: 221-command-time
+устройство: 2e8a:000a
+серийный номер: 0000000000000000
+порт: rfc2217://localhost:4221
+начало: 2026-12-14T01:51:19
+Source: Wokwi simulation (not physical hardware)
+USB ID source: Pico SDK expected configuration, not measured over physical USB
+Serial source: simulated info response
+   0.000 --> main_time_reset
+   0.282 <-- main_time_reset
+   0.282 <-- dbg read_line:122 got main_time_reset
+   0.282 <-- max reset
+   0.282 --> main_time_exec
+   0.688 <-- main_time_exec
+   0.688 <-- dbg read_line:122 got main_time_exec
+   0.703 <-- iteration avg 8.07 us, max 211 us
+   0.703 --> calc_pi
+   1.125 <-- calc_pi
+   1.125 <-- dbg read_line:122 got calc_pi
+  21.500 <-- pi: 3.14159165
+  21.516 <-- time: 4714 ms
+  21.516 --> main_time_exec
+  21.985 <-- main_time_exec
+  21.985 <-- dbg read_line:122 got main_time_exec
+  21.985 <-- iteration avg 15.76 us, max 4714989 us
+  27.000 --> main_time_exec
+  27.344 <-- main_time_exec
+  27.344 <-- dbg read_line:122 got main_time_exec
+  27.344 <-- iteration avg 7.50 us, max 4714989 us
+  27.344 --> main_time_reset
+  27.797 <-- main_time_reset
+  27.797 <-- dbg read_line:122 got main_time_reset
+  27.797 <-- max reset
+  27.797 --> main_time_exec
+  28.219 <-- main_time_exec
+  28.219 <-- dbg read_line:122 got main_time_exec
+  28.219 <-- iteration avg 6.79 us, max 210 us
+итог: отправлено команд 7, принято строк 22
+Local result: CAPTURE OK

@@ -1,0 +1,20 @@
+задание: 2.2.3
+проект: 221-command-time
+устройство: 2e8a:000a
+серийный номер: 0000000000000000
+порт: rfc2217://localhost:4221
+начало: 2026-12-14T01:51:01
+Source: Wokwi simulation (not physical hardware)
+USB ID source: Pico SDK expected configuration, not measured over physical USB
+Serial source: simulated info response
+   0.000 --> calc_pi
+   0.266 <-- calc_pi
+   0.281 <-- dbg read_line:122 got calc_pi
+   1.000 --> uptime
+  16.281 <-- pi: 3.14159165
+  16.281 <-- time: 4714 ms
+  16.281 <-- uptime
+  16.281 <-- dbg read_line:122 got uptime
+  16.281 <-- uptime: 7685 ms
+итог: отправлено команд 2, принято строк 7
+Local result: CAPTURE OK

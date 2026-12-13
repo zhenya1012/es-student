@@ -1,0 +1,5 @@
+[wokwi]
+version = 1
+firmware = "build/221_command_time.uf2"
+elf = "build/221_command_time.elf"
+rfc2217ServerPort = 4221
