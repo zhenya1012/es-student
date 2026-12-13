@@ -1,0 +1,5 @@
+[wokwi]
+version = 1
+firmware = "build/231_firmware_template.uf2"
+elf = "build/231_firmware_template.elf"
+rfc2217ServerPort = 4231

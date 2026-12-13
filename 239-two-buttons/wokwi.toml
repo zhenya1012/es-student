@@ -1,0 +1,5 @@
+[wokwi]
+version = 1
+firmware = "build/239_two_buttons.uf2"
+elf = "build/239_two_buttons.elf"
+rfc2217ServerPort = 4239
