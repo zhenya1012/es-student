@@ -1,7 +1,7 @@
 задание: 2.2.1
 проект: 221-command-time
-устройство: model
-серийный номер: not applicable
+устройство: 2e8a:000a
+серийный номер: 0000000000000000
 порт: synthetic virtual clock
 начало: 2026-12-14T02:12:39
    0.000 --> clk_info
@@ -19,3 +19,7 @@
    0.404 <-- board: pico
    0.404 <-- pico-sdk: 2.3.0
 итог: отправлено команд 2, принято строк 12
+
+Source: Synthetic reference model
+USB ID source: Pico SDK configuration
+Serial source: Wokwi 2.2.3 reference
