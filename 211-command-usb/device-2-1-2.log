@@ -1,0 +1,36 @@
+задание: 2.1.2
+проект: 211-command-usb
+устройство: 2e8a:000a
+серийный номер: 0000000000000000
+порт: rfc2217://localhost:4211
+начало: 2026-12-14T01:44:13
+Source: Wokwi simulation (not physical hardware)
+USB ID source: Pico SDK expected configuration, not measured over physical USB
+Serial source: info command in this same Wokwi session
+   0.000 --> enable
+   0.140 <-- enable
+   0.140 <-- dbg read_line:87 got enable
+   0.140 <-- inf cmd_enable:28 led on
+   1.703 --> disable
+   1.843 <-- disable
+   1.843 <-- dbg read_line:87 got disable
+   1.843 <-- inf cmd_disable:34 led off
+   3.406 --> info
+   3.515 <-- info
+   3.515 <-- dbg read_line:87 got info
+   3.515 <-- project: 211-command-usb
+   3.531 <-- repo: https://github.com/zhenya1012/es-student
+   3.531 <-- board: pico
+   3.531 <-- serial: 0000000000000000
+   3.531 <-- chip: manufacturer 0x927, part 0x0002, revision 1
+   3.531 <-- pico-sdk: 2.3.0
+   5.093 --> ping
+   5.203 <-- ping
+   5.203 <-- dbg read_line:87 got ping
+   5.203 <-- pong
+   6.765 --> nosuchcommand
+   7.046 <-- nosuchcommand
+   7.046 <-- dbg read_line:87 got nosuchcommand
+   7.046 <-- err handle_command:71 unknown command: nosuchcommand
+итог: отправлено команд 5, принято строк 20
+Result: PASS
