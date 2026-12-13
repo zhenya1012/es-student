@@ -2,7 +2,7 @@
 #include <stddef.h>
 #include "platform/platform.h"
 #include "systime/systime.h"
-#define DEBOUNCE_MS 20
+#define DEBOUNCE_US 20000
 typedef enum { RELEASED, PRESS_PENDING, PRESSED, RELEASE_PENDING } button_state_t;
 static button_state_t button_state;
 static uint64_t changed_us;
@@ -25,7 +25,7 @@ void button_task_handle(void)
             break;
         case PRESS_PENDING:
             if (!pressed) button_state = RELEASED;
-            else if (now - changed_us >= DEBOUNCE_MS * 1000u) {
+            else if (now - changed_us >= DEBOUNCE_US) {
                 button_state = PRESSED;
                 ++presses;
                 if (callback != NULL) callback();
@@ -36,7 +36,7 @@ void button_task_handle(void)
             break;
         case RELEASE_PENDING:
             if (pressed) button_state = PRESSED;
-            else if (now - changed_us >= DEBOUNCE_MS * 1000u) button_state = RELEASED;
+            else if (now - changed_us >= DEBOUNCE_US) button_state = RELEASED;
             break;
     }
 }

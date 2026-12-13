@@ -1,0 +1,21 @@
+задание: 2.2.1
+проект: 221-command-time
+устройство: model
+серийный номер: not applicable
+порт: synthetic virtual clock
+начало: 2026-12-14T02:12:39
+   0.000 --> clk_info
+   0.002 <-- clk_info
+   0.002 <-- signal     set_khz measured_khz
+   0.002 <-- clk_ref      12000        12000
+   0.002 <-- clk_sys     125000       125000
+   0.002 <-- clk_peri    125000       125000
+   0.002 <-- clk_usb      48000        48000
+   0.002 <-- clk_adc      48000        48000
+   0.002 <-- rosc             -         6500
+   0.402 --> info
+   0.404 <-- info
+   0.404 <-- project: 221-command-time
+   0.404 <-- board: pico
+   0.404 <-- pico-sdk: 2.3.0
+итог: отправлено команд 2, принято строк 12

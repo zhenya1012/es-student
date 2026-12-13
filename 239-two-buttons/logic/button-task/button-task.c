@@ -1,7 +1,7 @@
 #include "button-task/button-task.h"
 #include <stddef.h>
 #include "systime/systime.h"
-#define DEBOUNCE_MS 20
+#define DEBOUNCE_US 20000
 typedef enum { RELEASED, PRESS_PENDING, PRESSED, RELEASE_PENDING } button_state_t;
 typedef struct { button_state_t state; uint64_t changed_us; uint32_t presses; button_task_callback_t callback; } button_t;
 static button_t buttons[PLATFORM_BUTTON_COUNT];
@@ -20,7 +20,7 @@ static void handle_button(platform_button_t button)
             break;
         case PRESS_PENDING:
             if (!pressed) b->state=RELEASED;
-            else if (now-b->changed_us >= DEBOUNCE_MS*1000u) {
+            else if (now-b->changed_us >= DEBOUNCE_US) {
                 b->state=PRESSED; ++b->presses;
                 if (b->callback != NULL) b->callback();
             }
@@ -30,7 +30,7 @@ static void handle_button(platform_button_t button)
             break;
         case RELEASE_PENDING:
             if (pressed) b->state=PRESSED;
-            else if (now-b->changed_us >= DEBOUNCE_MS*1000u) b->state=RELEASED;
+            else if (now-b->changed_us >= DEBOUNCE_US) b->state=RELEASED;
             break;
     }
 }

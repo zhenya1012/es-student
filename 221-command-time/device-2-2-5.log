@@ -1,0 +1,64 @@
+задание: 2.2.5
+проект: 221-command-time
+устройство: model
+серийный номер: not applicable
+порт: synthetic virtual clock
+начало: 2026-12-14T02:12:39
+   0.000 --> clk_info
+   0.002 <-- clk_info
+   0.002 <-- signal     set_khz measured_khz
+   0.002 <-- clk_ref      12000        12000
+   0.002 <-- clk_sys     125000       125000
+   0.002 <-- clk_peri    125000       125000
+   0.002 <-- clk_usb      48000        48000
+   0.002 <-- clk_adc      48000        48000
+   0.002 <-- rosc             -         6500
+   0.402 --> main_time_exec
+   0.404 <-- main_time_exec
+   0.404 <-- iteration avg 2.40 us, max 3 us
+   0.804 --> calc_pi
+   0.806 <-- calc_pi
+   5.486 <-- pi: 3.14159165
+   5.486 <-- time: 4680 ms
+   5.886 --> clk_sys_low
+   5.888 <-- clk_sys_low
+   5.888 <-- clk_sys 62500 kHz
+  11.288 --> clk_info
+  11.290 <-- clk_info
+  11.290 <-- signal     set_khz measured_khz
+  11.290 <-- clk_ref      12000        12000
+  11.290 <-- clk_sys      62500        62500
+  11.290 <-- clk_peri     48000        48000
+  11.290 <-- clk_usb      48000        48000
+  11.290 <-- clk_adc      48000        48000
+  11.290 <-- rosc             -         6500
+  11.690 --> main_time_exec
+  11.692 <-- main_time_exec
+  11.692 <-- iteration avg 4.80 us, max 5 us
+  12.092 --> calc_pi
+  12.094 <-- calc_pi
+  21.454 <-- pi: 3.14159165
+  21.454 <-- time: 9360 ms
+  21.854 --> uptime
+  21.856 <-- uptime
+  21.856 <-- uptime: 21856 ms
+  22.256 --> uptime
+  22.258 <-- uptime
+  22.258 <-- uptime: 22258 ms
+  22.658 --> clk_sys_default
+  22.660 <-- clk_sys_default
+  22.660 <-- clk_sys 125000 kHz
+  23.060 --> clk_info
+  23.062 <-- clk_info
+  23.062 <-- signal     set_khz measured_khz
+  23.062 <-- clk_ref      12000        12000
+  23.062 <-- clk_sys     125000       125000
+  23.062 <-- clk_peri     48000        48000
+  23.062 <-- clk_usb      48000        48000
+  23.062 <-- clk_adc      48000        48000
+  23.062 <-- rosc             -         6500
+  23.462 --> calc_pi
+  23.464 <-- calc_pi
+  28.144 <-- pi: 3.14159165
+  28.144 <-- time: 4680 ms
+итог: отправлено команд 12, принято строк 45
