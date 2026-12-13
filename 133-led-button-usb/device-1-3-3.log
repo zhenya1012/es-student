@@ -1,7 +1,14 @@
+задание: 1.3.3
+проект: 133-led-button-usb
+устройство: 2e8a:000a
+серийный номер: 0000000000000000
+Источник: Wokwi simulation
+USB ID source: Pico SDK configuration
+Serial source: simulated device passport 1.3.7
+Serial scope: simulation series reference
 Source: Wokwi simulation
-Task: 1.3.3
-Started: 2026-12-14T01:25:48.151768
-Port: rfc2217://localhost:4000
+начало: 2026-12-14T01:25:48.151768
+порт: rfc2217://localhost:4000
    8.781 <-- led on
   10.265 <-- led off
   12.328 <-- led on
