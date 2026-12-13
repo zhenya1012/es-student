@@ -1,0 +1,77 @@
+задание: 2.1.4
+проект: 211-command-usb
+устройство: 2e8a:000a
+серийный номер: 0000000000000000
+порт: rfc2217://localhost:4211
+начало: 2026-12-14T01:40:40
+Source: Wokwi simulation (not physical hardware)
+USB ID source: Pico SDK expected configuration, not measured over physical USB
+Serial source: info command in this same Wokwi session
+   0.000 --> fw_info
+   0.172 <-- fw_info
+   0.172 <-- dbg read_line:87 got fw_info
+   0.172 <-- object          address     value
+   0.172 <-- main            0x10000339  0xb5f0
+   0.188 <-- fw_info         0x10000765  0x4b3d
+   0.188 <-- commands        0x10007ec0
+   0.188 <-- - enable        0x10000281
+   0.188 <-- - disable       0x100002bd
+   0.188 <-- - info          0x100002f9
+   0.188 <-- - version       0x10000301
+   0.188 <-- - ping          0x10000309
+   0.188 <-- - mem_info      0x10000319
+   0.188 <-- - fw_info       0x10000321
+   0.188 <-- - dev_info      0x10000329
+   0.188 <-- - boot_info     0x10000331
+   0.188 <-- DEVICE_PROJECT  0x10007888  211-command-usb
+   0.188 <-- DEVICE_BOARD    0x100078e0  pico
+   0.188 <-- data_variable   0x20000f54  101
+   0.188 <-- bss_variable    0x20001f1c  1
+   0.188 <-- stack_variable  0x20041f7c  1946
+   0.188 <-- heap_variable   0x20002418  1951
+   1.766 --> fw_info
+   1.922 <-- fw_info
+   1.922 <-- dbg read_line:87 got fw_info
+   1.922 <-- object          address     value
+   1.922 <-- main            0x10000339  0xb5f0
+   1.922 <-- fw_info         0x10000765  0x4b3d
+   1.922 <-- commands        0x10007ec0
+   1.922 <-- - enable        0x10000281
+   1.922 <-- - disable       0x100002bd
+   1.922 <-- - info          0x100002f9
+   1.922 <-- - version       0x10000301
+   1.922 <-- - ping          0x10000309
+   1.922 <-- - mem_info      0x10000319
+   1.922 <-- - fw_info       0x10000321
+   1.922 <-- - dev_info      0x10000329
+   1.922 <-- - boot_info     0x10000331
+   1.922 <-- DEVICE_PROJECT  0x10007888  211-command-usb
+   1.938 <-- DEVICE_BOARD    0x100078e0  pico
+   1.938 <-- data_variable   0x20000f54  102
+   1.938 <-- bss_variable    0x20001f1c  2
+   1.938 <-- stack_variable  0x20041f7c  1946
+   1.938 <-- heap_variable   0x20002418  1951
+   3.500 --> fw_info
+   3.672 <-- fw_info
+   3.672 <-- dbg read_line:87 got fw_info
+   3.672 <-- object          address     value
+   3.672 <-- main            0x10000339  0xb5f0
+   3.672 <-- fw_info         0x10000765  0x4b3d
+   3.672 <-- commands        0x10007ec0
+   3.672 <-- - enable        0x10000281
+   3.688 <-- - disable       0x100002bd
+   3.688 <-- - info          0x100002f9
+   3.688 <-- - version       0x10000301
+   3.688 <-- - ping          0x10000309
+   3.688 <-- - mem_info      0x10000319
+   3.688 <-- - fw_info       0x10000321
+   3.688 <-- - dev_info      0x10000329
+   3.688 <-- - boot_info     0x10000331
+   3.688 <-- DEVICE_PROJECT  0x10007888  211-command-usb
+   3.688 <-- DEVICE_BOARD    0x100078e0  pico
+   3.688 <-- data_variable   0x20000f54  103
+   3.688 <-- bss_variable    0x20001f1c  3
+   3.703 <-- stack_variable  0x20041f7c  1946
+   3.703 <-- heap_variable   0x20002418  1951
+итог: отправлено команд 3, принято строк 63
+Result: PASS

@@ -1,0 +1,5 @@
+[wokwi]
+version = 1
+firmware = "build/211_command_usb.uf2"
+elf = "build/211_command_usb.elf"
+rfc2217ServerPort = 4211

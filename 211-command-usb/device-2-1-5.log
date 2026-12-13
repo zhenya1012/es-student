@@ -1,0 +1,20 @@
+задание: 2.1.5
+проект: 211-command-usb
+устройство: 2e8a:000a
+серийный номер: 0000000000000000
+порт: rfc2217://localhost:4211
+начало: 2026-12-14T01:40:46
+Source: Wokwi simulation (not physical hardware)
+USB ID source: Pico SDK expected configuration, not measured over physical USB
+Serial source: info command in this same Wokwi session
+   0.000 --> dev_info
+   0.188 <-- dev_info
+   0.188 <-- dbg read_line:87 got dev_info
+   0.188 <-- struct          address     size offset value
+   0.188 <-- device_card     0x20000f40    20
+   0.188 <-- - version       0x20000f40     4      0 0x00010000
+   0.188 <-- - name          0x20000f44    13      4 es-cmd-usb
+   0.188 <-- - revision      0x20000f51     1     17 2
+   0.188 <-- fields 18, sizeof 20, padding 2
+итог: отправлено команд 1, принято строк 8
+Result: PASS

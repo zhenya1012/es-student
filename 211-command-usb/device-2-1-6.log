@@ -1,0 +1,50 @@
+задание: 2.1.6
+проект: 211-command-usb
+устройство: 2e8a:000a
+серийный номер: 0000000000000000
+порт: rfc2217://localhost:4211
+начало: 2026-12-14T01:40:47
+Source: Wokwi simulation (not physical hardware)
+USB ID source: Pico SDK expected configuration, not measured over physical USB
+Serial source: info command in this same Wokwi session
+Precondition: disable sent and acknowledged before timed exchange
+   0.000 --> boot_info
+   0.219 <-- boot_info
+   0.219 <-- dbg read_line:87 got boot_info
+   0.219 <-- vector table   0x10000100
+   0.219 <-- stack top    0x20042000
+   0.219 <-- reset        0x100001f7
+   0.219 <-- reset (even) 0x100001f6
+   0.219 <-- gpio in        0xd0000004
+   0.219 <-- led bit      0
+   0.219 <-- gpio_get     0
+   1.781 --> enable
+   1.922 <-- enable
+   1.922 <-- dbg read_line:87 got enable
+   1.937 <-- inf cmd_enable:28 led on
+   3.547 --> boot_info
+   3.750 <-- boot_info
+   3.750 <-- dbg read_line:87 got boot_info
+   3.750 <-- vector table   0x10000100
+   3.750 <-- stack top    0x20042000
+   3.750 <-- reset        0x100001f7
+   3.750 <-- reset (even) 0x100001f6
+   3.765 <-- gpio in        0xd0000004
+   3.765 <-- led bit      1
+   3.765 <-- gpio_get     1
+   5.328 --> disable
+   5.500 <-- disable
+   5.500 <-- dbg read_line:87 got disable
+   5.500 <-- inf cmd_disable:34 led off
+   7.078 --> boot_info
+   7.281 <-- boot_info
+   7.281 <-- dbg read_line:87 got boot_info
+   7.281 <-- vector table   0x10000100
+   7.281 <-- stack top    0x20042000
+   7.297 <-- reset        0x100001f7
+   7.297 <-- reset (even) 0x100001f6
+   7.297 <-- gpio in        0xd0000004
+   7.297 <-- led bit      0
+   7.297 <-- gpio_get     0
+итог: отправлено команд 5, принято строк 33
+Result: PASS
