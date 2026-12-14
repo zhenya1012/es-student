@@ -54,3 +54,8 @@ void led_task_next_period(void)
     else if (period == 500) led_task_set_period_ms(1000);
     else led_task_set_period_ms(250);
 }
+
+void led_task_blink(void)
+{
+    led_task_set_state(LED_STATE_BLINK);
+}
